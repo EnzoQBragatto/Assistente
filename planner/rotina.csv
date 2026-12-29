@@ -1,0 +1,4 @@
+﻿ID,Dia,Hora,Minutos,Objetivo ID,Regra
+S-01,Terça,19:00,30,O-01,Sessão regular
+S-02,Quinta,19:00,30,O-01,Sessão regular
+S-03,Sábado,10:00,30,O-01,Domingo às 10h pode substituir; não somar sessões

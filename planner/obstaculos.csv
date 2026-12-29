@@ -1,0 +1,4 @@
+﻿ID,Objetivo ID,Sinal,Alternativa,Decisão
+R-01,O-01,Sem internet,Prática local com arquivo salvo,Registrar dúvida sem inventar resposta
+R-02,O-01,Sábado e domingo indisponíveis,Registrar déficit e replanejar,Aprovar prazo ou escopo
+R-03,O-01,Dois cálculos incorretos,Isolar fórmula em três linhas,Manter bloqueio se persistir

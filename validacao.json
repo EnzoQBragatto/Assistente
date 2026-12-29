@@ -1,0 +1,26 @@
+{
+  "links_ausentes": [],
+  "habilidades_com_testes": 5,
+  "minutos_por_semana": {
+    "1": 90,
+    "2": 90,
+    "3": 90,
+    "4": 90
+  },
+  "minutos_totais": 360,
+  "dependencias_validas": true,
+  "imagens": {
+    "planner": {
+      "largura": 1600,
+      "altura": 1700
+    },
+    "habilidade": {
+      "largura": 1450,
+      "altura": 1100
+    }
+  },
+  "dados": "fictícios",
+  "execucao": "testes textuais pelo Codex",
+  "notion": "modelo importável; implantação no workspace pendente de conexão",
+  "revisao_visual": "capturas inspecionadas pelo assistente"
+}

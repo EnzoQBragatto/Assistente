@@ -1,0 +1,6 @@
+﻿ID,Nome,Objetivo ID,Semana,Minutos,Depende de,Definição de pronto,Status
+A-01,Cadastrar itens,O-01,1,60,,10 itens com código e quantidade,Concluída
+A-02,Testar cálculos,O-01,1,30,A-01,Três cálculos conferidos manualmente,Pendente
+A-03,Entradas e saídas,O-01,2,90,A-02,Saldo confere após três movimentações,Pendente
+A-04,Resumo e alertas,O-01,3,90,A-03,Resumo e alerta de estoque baixo conferidos,Pendente
+A-05,Teste de domínio,O-01,4,90,A-04,Checklist com pelo menos 8 acertos de 10,Pendente
